@@ -59,25 +59,20 @@ Key points:
 
 ## TABULATION LED Characteristics (850 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+<img width="1076" height="1356" alt="image" src="https://github.com/user-attachments/assets/b9e7c6f6-ff80-417a-ac48-f7eb8bf6e9d7" />
+
 
 <img width="1200" height="1600" alt="Laser" src="https://github.com/user-attachments/assets/2c3bfdae-b491-4496-8090-f404c79241db" />
 
 ## TABULATION LASER Characteristics (1310 nm)
 
-| Forward Voltage \(V_f\) (V) | Forward Current \(I_f\) (mA) |
-|-----------------------------|------------------------------|
-|                             |                              |
-|                             |                              |
-|                             |                              |
+<img width="1600" height="1577" alt="image" src="https://github.com/user-attachments/assets/149a7a4c-815c-4c17-bd0a-9d862b3db0a0" />
+
 ---
 
 ## MODEL GRAPH
 *(Insert IV characteristics graph and optical power plots here)*
+<img width="1344" height="1080" alt="image" src="https://github.com/user-attachments/assets/d56563b5-a38f-4571-a346-d05d98336bc2" />
 
 ---
 
